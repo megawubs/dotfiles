@@ -232,8 +232,6 @@ cask "1password"
 cask "1password-cli"
 # AeroSpace is an i3-like tiling window manager for macOS
 cask "nikitabobko/tap/aerospace"
-# Application launcher and productivity software
-cask "alfred"
 # Electronics prototyping platform
 cask "arduino-ide"
 # Tool to flash OS images to SD cards & USB drives
