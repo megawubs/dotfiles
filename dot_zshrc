@@ -4,3 +4,5 @@ export PATH="$HOME/.composer/vendor/bin:$PATH"
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+. "$HOME/.config/laravel-cli/env.sh"
