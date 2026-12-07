@@ -208,7 +208,7 @@ nnoremap <c-k> <c-w>k
 map L <Action>(QuickImplementations)
 
 """ abcdefghijklmnopqrstvwxyz
-Action map <leader>a <Action>(ShowIntentionActions)
+map <leader>a <Action>(ShowIntentionActions)
 let g:WhichKeyDesc_actions = "<leader>a Show Intentions"
 
 """ Bookmarks
@@ -677,10 +677,20 @@ let g:WhichKeyDesc_run_tool = "<leader>rf Tool"
 map <leader>ra <Action>(RunAnything)
 let g:WhichKeyDesc_run_tool = "<leader>ra Run Anything..."
 
-""" Code Notes
-let g:WhichKeyDesc_code_notes = "<leader>c Code Notes"
-map <leader>cn <Action>(Air.CodeNotes.CreateNote)
-let g:WhichKeyDesc_code_notes_create = "<leader>cn Create Note"
+""" Air (agents)
+let g:WhichKeyDesc_air = "<leader>A Air"
+map <leader>Ap <Action>(AgentPrompt.OpenGlobalPalette)
+let g:WhichKeyDesc_air_prompt = "<leader>Ap Prompt"
+map <leader>Aa <Action>(AgentPrompt.AskAI)
+let g:WhichKeyDesc_air_ask = "<leader>Aa Ask AI"
+map <leader>An <Action>(Air.CodeNotes.CreateNote)
+let g:WhichKeyDesc_air_note = "<leader>An Create Note"
+map <leader>Ax <Action>(AgentPrompt.AddToAgentContext)
+let g:WhichKeyDesc_air_context = "<leader>Ax Add to Context"
+map <leader>As <Action>(AgentThreads.SelectSession)
+let g:WhichKeyDesc_air_session = "<leader>As Select Session"
+map <leader>Av <Action>(AgentThreads.SwitchSourceAndAgentThreadView)
+let g:WhichKeyDesc_air_switch_view = "<leader>Av Switch Code/Agent View"
 
 """ Tool Windows
 let g:WhichKeyDesc_tools = "<leader>t Tools"
@@ -781,8 +791,6 @@ map <leader>e <Action>(ActivateProjectToolWindow)
 let g:WhichKeyDesc_explorer = "<leader>e Explorer"
 map <C-z> <Action>(ToggleDistractionFreeMode)
 let g:WhichKeyDesc_distraction_free = "<C-z> Toggle Distraction Free Mode"
-map <leader>a <Action>(ShowIntentionActions)
-let g:WhichKeyDesc_actions = "<leader>a Show Intentions"
 map <leader>E <Action>(EditSource)
 let g:WhichKeyDesc_edit_source = "<leader>E Edit Source"
 
