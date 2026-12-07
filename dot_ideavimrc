@@ -677,6 +677,11 @@ let g:WhichKeyDesc_run_tool = "<leader>rf Tool"
 map <leader>ra <Action>(RunAnything)
 let g:WhichKeyDesc_run_tool = "<leader>ra Run Anything..."
 
+""" Code Notes
+let g:WhichKeyDesc_code_notes = "<leader>c Code Notes"
+map <leader>cn <Action>(Air.CodeNotes.CreateNote)
+let g:WhichKeyDesc_code_notes_create = "<leader>cn Create Note"
+
 """ Tool Windows
 let g:WhichKeyDesc_tools = "<leader>t Tools"
 map <leader>ta <Action>(ActivateAIAssistantToolWindow)
