@@ -235,7 +235,7 @@ cask "nikitabobko/tap/aerospace"
 # Electronics prototyping platform
 cask "arduino-ide"
 # Tool to flash OS images to SD cards & USB drives
-cask "balenaetcher"
+cask "etcher"
 # E-books management software
 cask "calibre"
 # Terminal-based AI coding assistant
