@@ -234,8 +234,6 @@ cask "1password-cli"
 cask "nikitabobko/tap/aerospace"
 # Electronics prototyping platform
 cask "arduino-ide"
-# Tool to flash OS images to SD cards & USB drives
-cask "etcher"
 # E-books management software
 cask "calibre"
 # Terminal-based AI coding assistant
@@ -248,6 +246,8 @@ cask "deezer"
 cask "discord"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Tool to flash OS images to SD cards & USB drives
+cask "etcher"
 # Calendar software
 cask "fantastical"
 # UI toolkit for building applications for mobile, web and desktop
